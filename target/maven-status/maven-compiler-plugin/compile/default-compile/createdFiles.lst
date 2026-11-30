@@ -1,0 +1,5 @@
+com\mycompany\nominas\model\Empleado.class
+com\mycompany\nominas\dao\EmpleadoDAO.class
+com\mycompany\nominas\config\WebInitializer.class
+com\mycompany\nominas\config\WebConfig.class
+com\mycompany\nominas\controller\NominasController.class
